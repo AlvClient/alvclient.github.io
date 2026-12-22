@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALV CLIENT — DDNet Experience</title>
+<style>
+:root{--bg:#071321;--panel:#0d2035;--panel2:#102943;--blue:#2798ff;--cyan:#62d6ff;--text:#eaf5ff;--muted:#91a9bf;--line:#1c3b59}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#123b64 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px;font-size:19px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,var(--cyan),#176bdf);display:grid;place-items:center;color:#031426;font-weight:1000;box-shadow:0 0 28px #2798ff55}
+.links{display:flex;gap:27px;color:var(--muted);font-size:14px}.links a:hover{color:white}.navbtn,.primary{background:linear-gradient(110deg,#1685ed,#39baff);color:#031426;font-weight:800;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
+.hero{min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:65px 0 80px}
+.tag{display:inline-flex;align-items:center;gap:8px;color:#8bdcff;border:1px solid #258ddd55;background:#0e2c48;padding:8px 12px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:1px}
+h1{font-size:clamp(48px,7vw,78px);line-height:.98;letter-spacing:-3px;margin:22px 0 18px}h1 span{background:linear-gradient(90deg,#64d8ff,#258cff);-webkit-background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;line-height:1.75;max-width:520px}.actions{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}.secondary{border:1px solid #315675;background:#10263c;color:#d9edff;padding:12px 18px;border-radius:10px;font-weight:700}
+.hero-art{height:390px;border:1px solid #2c6390;border-radius:25px;background:linear-gradient(145deg,#123c63,#091a2c 65%);position:relative;overflow:hidden;box-shadow:0 25px 80px #0008}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #4ebaff30;border-radius:50%;width:390px;height:390px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.hero-art:after{width:270px;height:270px}
+.orb{position:absolute;width:150px;height:150px;border-radius:50%;left:50%;top:47%;transform:translate(-50%,-50%);background:radial-gradient(circle at 35% 28%,#b9f1ff,#3daaff 35%,#0754a9 75%);box-shadow:0 0 75px #239cff88}
+.tee{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font-size:76px;filter:drop-shadow(0 10px 12px #001)}
+.float{position:absolute;background:#0b2034dd;border:1px solid #3b78a5;padding:12px 15px;border-radius:12px;font-size:12px;color:#bde7ff;box-shadow:0 10px 25px #0005}.f1{top:45px;left:25px}.f2{right:22px;top:110px}.f3{bottom:35px;left:55px}
+.art-caption{position:absolute;bottom:26px;right:25px;color:#75bce9;font-size:11px;letter-spacing:2px}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:34px}.eyebrow{color:#56bfff;font-size:11px;letter-spacing:2px;font-weight:800}.section-head h2{font-size:34px;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:linear-gradient(145deg,#102943,#0b1c2d);border:1px solid var(--line);padding:24px;border-radius:16px;min-height:170px}.ico{width:42px;height:42px;border-radius:12px;background:#123e62;color:#6bd3ff;display:grid;place-items:center;font-size:20px;margin-bottom:18px}.feature h3{margin:0 0 9px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
+.download{background:linear-gradient(120deg,#0e3152,#0b1b2c);border:1px solid #28577c;border-radius:22px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}.download h2{font-size:30px;margin:0 0 8px}.download p{color:var(--muted);margin:0;line-height:1.6}
+footer{border-top:1px solid #ffffff12;padding:26px 0;color:#718ba3;font-size:12px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{height:310px}.grid{grid-template-columns:1fr}.download{display:block}.download .primary{margin-top:22px}footer{flex-direction:column}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#"><span class="logo">A</span> ALV CLIENT</a><div class="links"><a href="#features">Özellikler</a><a href="#about">Hakkında</a><a href="#download">İndir</a></div><a class="navbtn" href="#download">Başla ↗</a></nav>
+<main>
+<div class="hero" id="about">
+<div><div class="tag">✦ DDNET İÇİN YENİ NESİL DENEYİM</div><h1>PLAY<br><span>YOUR WAY.</span></h1><p class="lead">DDNet deneyimini kendi tarzına göre şekillendir. Modern arayüz, kişiselleştirilebilir görünüm ve kullanışlı araçlar tek bir yerde.</p><div class="actions"><a class="primary" href="https://drive.google.com/file/d/1cTayeW2SM-25fKL6ZA9NcgmxlmQi4wKd/view?usp=sharing" target="_blank" rel="noopener">ALV CLIENT'İ İNDİR ↗</a><a class="secondary" href="#features">Özellikleri gör</a></div></div>
+<div class="hero-art"><div class="float f1">✦ CUSTOM HUD</div><div class="float f2">● BLUE EDITION</div><div class="float f3">⚡ SMOOTH EXPERIENCE</div><div class="orb"></div><div class="tee">◉</div><div class="art-caption">ALV / CLIENT 01</div></div>
+</div>
+<section id="features"><div class="section-head"><div class="eyebrow">ALV CLIENT</div><h2>Oyun tarzını özelleştir.</h2><p>Her ayrıntı senin kontrolünde.</p></div><div class="grid">
+<div class="feature"><div class="ico">⌘</div><h3>Kişisel arayüz</h3><p>Temiz, modern ve mavi tonlarla tasarlanmış kullanıcı deneyimi.</p></div>
+<div class="feature"><div class="ico">◈</div><h3>HUD özelleştirme</h3><p>Oyun ekranını kendi tercihlerine göre düzenle ve önemli bilgileri öne çıkar.</p></div>
+<div class="feature"><div class="ico">⚙</div><h3>Esnek ayarlar</h3><p>Görünüm ve kullanım seçeneklerini tek bir merkezden yönet.</p></div>
+<div class="feature"><div class="ico">◉</div><h3>Görsel seçenekler</h3><p>Renkleri, efektleri ve arayüz detaylarını kendi stiline uyarla.</p></div>
+<div class="feature"><div class="ico">⌁</div><h3>Akıcı deneyim</h3><p>Sade tasarım sayesinde aradığın ayarlara hızlıca ulaş.</p></div>
+<div class="feature"><div class="ico">✦</div><h3>Topluluk odaklı</h3><p>Yeni özellikler ve güncellemeler için ALV dünyasını takip et.</p></div>
+</div></section>
+<section id="download"><div class="download"><div><div class="eyebrow">HAZIR MISIN?</div><h2>ALV Client ile tanış.</h2><p>ALV Client dosyasını Google Drive üzerinden indirebilirsin. İndirme sayfası yeni sekmede açılır.</p></div><a class="primary" href="https://drive.google.com/file/d/1cTayeW2SM-25fKL6ZA9NcgmxlmQi4wKd/view?usp=sharing" target="_blank" rel="noopener">ŞİMDİ İNDİR ↓</a></div></section>
+</main>
+<footer><span>© 2026 ALV CLIENT. Tüm hakları saklıdır.</span><span>Bağımsız topluluk projesi · DDNet ile resmî bağlantısı yoktur.</span></footer>
+</div>
+</body></html>
